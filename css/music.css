@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   /* justify-content: center; */
+   flex-direction: column;
+   background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
+}
+/* 导航栏 */
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    /* background-color: red;  */
+}
+nav{
+    width:100%;
+    /* background-color: antiquewhite; */
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    height: 100%;
+    padding: 0 10px; /* 添加一些内边距 */
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: flex; /* 添加flex */
+    align-items: center; /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
+    height: 40px; /* 固定高度 */
+  
+}
+a:hover{
+    color: rgb(41, 175, 243);
+    background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+    border: #a8cfd6 1px solid;
+}
+
+
+/* 音乐播放器 */
+.music-box{
+    width:100%;
+    display: flex;
+    justify-content: space-around;
+    /* flex-wrap: wrap; */
+}
+p{
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    color: aliceblue;
+}
+ .spinning-circle {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            margin: 50px auto;
+            background-size: contain;
+        }
+
+.pgz{
+    background-image: url(../img/yinyue1.jpg);
+}
+.wwka{
+     background-image: url(../img/yinyue2.jpg);
+}
+.xygny{
+     background-image: url(../img/yinyue3.jpg);
+}
+.wz{
+     background-image: url(../img/yinyue4.jpg);
+}
+.wg{
+     background-image: url(../img/yinyue5.jpg);
+}
+.zrdmx{
+     background-image: url(../img/yinyue6.jpg);
+}

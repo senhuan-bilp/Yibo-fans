@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   /* justify-content: center; */
+   flex-direction: column;
+   background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
+}
+/* 导航栏 */
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    /* background-color: red;  */
+}
+nav{
+    width:100%;
+    /* background-color: antiquewhite; */
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    height: 100%;
+    padding: 0 10px; /* 添加一些内边距 */
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: flex; /* 添加flex */
+    align-items: center; /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
+    height: 40px; /* 固定高度 */
+  
+}
+a:hover{
+    color: rgb(41, 175, 243);
+    background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+    border: #a8cfd6 1px solid;
+}
+
+/* 翻牌 */
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top:10px ;
+    flex-wrap: wrap;
+    
+}
+
+.card{
+    margin-left: 30px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    padding:20px;
+    background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+    border-radius: 10px;
+    position: relative;
+    width:280px;
+    height:350px;
+}
+.flipcard{
+    width: 100%;
+    height: 100%;
+    /* 实现翻转效果 */
+    transform-style: preserve-3d;
+    /* CSS 过渡属性 */
+    transition: transform 0.8s ease;
+}
+.flipcard:hover{
+    transform: rotateY(180deg);
+}
+.flipcard-font{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    /* 元素旋转到背面时，完全消失不见 */
+     backface-visibility: hidden;
+}
+.flipcard-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background-image: linear-gradient(-20deg, #e9defa 0%, #fbfcdb 100%);
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    
+}
+
+
+.no1{
+    background-image: url(../img/no1.jpg);
+    background-size: cover;
+}
+.no2{
+    background-image: url(../img/no2.jpg);
+    background-size: cover;
+}
+.no3{
+    background-image: url(../img/no3.jpg);
+    background-size: cover;
+}
+.no4{
+    background-image: url(../img/no4.jpg);
+    background-size: cover;
+}
+.no5{
+    background-image: url(../img/no5.jpg);
+    background-size: cover;
+}
+.no6{
+    background-image: url(../img/no6.jpg);
+    background-size: cover;
+}
+.no7{
+    background-image: url(../img/no7.jpg);
+    background-size: cover;
+}
+.no8{
+    background-image: url(../img/no8.jpg);
+    background-size: cover;
+}
+.no9{
+    background-image: url(../img/no9.jpg);
+    background-size: cover;
+}
+.no10{
+    background-image: url(../img/no10.jpg);
+    background-size: cover;
+}
+.no11{
+    background-image: url(../img/no11.jpg);
+    background-size: cover;
+}
+.no12{
+    background-image: url(../img/no12.jpg);
+    background-size: cover;
+}
+p{
+    color: rgb(90, 99, 107);
+    font-size: 18px;
+    text-align: left;
+    padding: 3px 3px;
+}
