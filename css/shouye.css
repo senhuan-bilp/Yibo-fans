@@ -155,3 +155,21 @@ p{
             margin: 0 6px 8px 0;
             
         }
+
+        /* 页脚 */
+.last{
+  height:50px;
+  padding:10px;
+}
+.yejiao {
+    color: white;
+    font-weight:bold;
+    
+}
+.yejiao:hover{
+  background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+  border-radius: 15px;
+   color: rgb(87, 144, 173);
+}
+
+
